@@ -1,0 +1,380 @@
+{
+  "common": {
+    "hotelName": "Casa do Capitão",
+    "hotelFullName": "Hotel Casa do Capitão",
+    "back": "Voltar",
+    "success": "Sucesso",
+    "warning": "Atenção",
+    "error": "Erro",
+    "guests": "hóspedes",
+    "upTo": "Até",
+    "capacity": "Capacidade: até {{count}} hóspedes",
+    "openGoogleMaps": "Abrir no Google Maps",
+    "bookNow": "Reservar agora",
+    "viewRooms": "Ver quartos",
+    "viewDetails": "Ver detalhes",
+    "requestBooking": "Solicitar reserva",
+    "sendMessage": "Enviar mensagem",
+    "bookTable": "Reservar mesa",
+    "selectLanguage": "Selecionar idioma",
+    "searchLanguage": "Pesquisar idioma...",
+    "description": "Descrição",
+    "amenities": "Comodidades",
+    "roomNotFound": "Quarto não encontrado.",
+    "all": "Todas"
+  },
+  "feedback": {
+    "loading": "A carregar conteúdo...",
+    "refreshing": "A atualizar informações...",
+    "updated": "Conteúdo atualizado com sucesso.",
+    "processing": "A processar...",
+    "operationFailed": "Não foi possível concluir a operação. Tente novamente dentro de alguns instantes.",
+    "connectionHint": "Verifique a sua ligação à internet.",
+    "requiredFields": "Alguns campos obrigatórios não foram preenchidos.",
+    "offline": "Sem ligação à internet.",
+    "retry": "Tentar novamente"
+  },
+  "tabs": {
+    "home": "Início",
+    "rooms": "Quartos",
+    "booking": "Reservar",
+    "gallery": "Galeria",
+    "contact": "Contactos"
+  },
+  "home": {
+    "starBadge": "★ 4 Estrelas",
+    "tagline": "Hotel 4 estrelas na marginal da Baía de Inhambane",
+    "highlightsTitle": "Destaques",
+    "highlightsSubtitle": "Descubra o que torna o Casa do Capitão especial",
+    "historyTitle": "História Marítima",
+    "historySubtitle": "Da casa do capitão do porto ao hotel de referência",
+    "historyText": "O Hotel Casa do Capitão ocupa a antiga residência do capitão do porto de Inhambane, numa localização exclusiva na marginal da baía. Construído em 2010 sobre este património histórico, o hotel combina a arquitetura colonial e rústica da vila com hospitalidade internacional de luxo. Com vista panorâmica de 270° sobre a Baía de Inhambane, evoca a era marítima da província enquanto oferece todo o conforto moderno.",
+    "exploreTitle": "Explore o Hotel",
+    "exploreSubtitle": "Conheça todas as experiências que preparamos para si",
+    "exploreAbout": "Sobre o Hotel",
+    "exploreRestaurant": "Restaurante",
+    "exploreFacilities": "Facilidades",
+    "exploreLocation": "Localização",
+    "explorePolicies": "Políticas"
+  },
+  "about": {
+    "title": "Sobre o Hotel",
+    "sectionTitle": "Hotel Casa do Capitão",
+    "sectionSubtitle": "Luxo, história e hospitalidade em Inhambane",
+    "p1": "Bem-vindo ao Hotel Casa do Capitão, referência em hospitalidade na província de Inhambane, sul de Moçambique. Situado a cerca de 465 km ao norte de Maputo, o hotel goza de uma localização exclusiva na antiga residência do capitão do porto, entre a arquitetura colonial e rústica da vila histórica.",
+    "p2": "A área de Inhambane oferece uma fascinante mistura de influências portuguesas antigas com a cultura muçulmana local. O hotel reflete esta herança marítima e colonial, evocando a era dos navegadores e do comércio portuário, enquanto oferece conforto e serviço de padrão internacional.",
+    "highlightTitle": "Restaurante Clube Comodoro",
+    "highlightText": "O nosso restaurante estende-se sobre a lagoa e oferece uma experiência gastronómica de classe mundial. Desde mariscos frescos e grelhados à inspiração portuguesa, até buffets tradicionalmente decorados — o Clube Comodoro é um destino por si só.",
+    "p3": "Com 24 quartos primorosamente decorados com tecidos naturais e madeira, vista panorâmica de 270° sobre a Baía de Inhambane e facilidades para conferências de até 300 pessoas, o Casa do Capitão é o ponto de partida ideal para explorar a costa moçambicana, mergulho em Tofo e Barra, e a rica cultura da região."
+  },
+  "rooms": {
+    "title": "Quartos",
+    "subtitle": "24 unidades com vista para a baía",
+    "sectionTitle": "Acomodações",
+    "sectionSubtitle": "Escolha o quarto ideal para a sua estadia em Inhambane",
+    "intro": "O hotel dispõe de 19 quartos duplos, 5 apartamentos familiares e uma suite presidencial, todos com casa de banho privativa e vista para a Baía de Inhambane.",
+    "roomTitle": "Quarto",
+    "searchLabel": "Pesquisar quartos",
+    "searchPlaceholder": "Tipo de quarto, comodidade ou capacidade",
+    "noResults": "Não encontramos resultados para a sua pesquisa.",
+    "noResultsHint": "Experimente pesquisar por quarto duplo, suite, família, Wi-Fi ou vista para a baía."
+  },
+  "booking": {
+    "title": "Reservar",
+    "subtitle": "Solicite a sua estadia",
+    "sectionTitle": "Pedido de Reserva",
+    "sectionSubtitle": "Preencha o formulário e entraremos em contacto para confirmar",
+    "fullName": "Nome completo",
+    "fullNamePlaceholder": "Ex: João Silva",
+    "email": "Email",
+    "emailPlaceholder": "exemplo@email.com",
+    "phone": "Telefone / WhatsApp",
+    "phonePlaceholder": "+258 84 XXX XXXX",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "datePlaceholder": "DD/MM/AAAA",
+    "guests": "Número de hóspedes",
+    "guestsPlaceholder": "2",
+    "roomType": "Tipo de quarto",
+    "roomTypePlaceholder": "Selecione o tipo de quarto",
+    "message": "Mensagem (opcional)",
+    "messagePlaceholder": "Pedidos especiais, horário de chegada...",
+    "submit": "Enviar pedido de reserva",
+    "successMessage": "Pedido de reserva enviado com sucesso",
+    "errorMessage": "Não foi possível enviar o pedido. Tente novamente.",
+    "validation": {
+      "fullName": "Indique o nome completo.",
+      "email": "Indique um email válido.",
+      "phone": "Indique o telefone ou WhatsApp.",
+      "checkIn": "Indique a data de check-in.",
+      "checkOut": "Indique a data de check-out.",
+      "guests": "Indique o número de hóspedes.",
+      "roomType": "Selecione o tipo de quarto."
+    }
+  },
+  "gallery": {
+    "title": "Galeria",
+    "subtitle": "Imagens do hotel e arredores",
+    "sectionTitle": "Galeria de Imagens",
+    "sectionSubtitle": "Explore o Casa do Capitão em fotografias",
+    "categories": {
+      "hotel": "Hotel",
+      "quartos": "Quartos",
+      "restaurante": "Restaurante",
+      "piscina": "Piscina",
+      "baia": "Baía"
+    },
+    "items": {
+      "g1": "Fachada do Hotel Casa do Capitão",
+      "g2": "Hall de entrada",
+      "g3": "Terraço com vista para a baía",
+      "g4": "Quarto duplo com vista mar",
+      "g5": "Suite presidencial",
+      "g6": "Apartamento familiar",
+      "g7": "Restaurante Clube Comodoro",
+      "g8": "Mariscos frescos",
+      "g9": "Jantar à beira da lagoa",
+      "g10": "Piscina exterior",
+      "g11": "Bar da piscina",
+      "g12": "Baía de Inhambane",
+      "g13": "Pôr do sol na marginal",
+      "g14": "Vista aérea da baía"
+    }
+  },
+  "contact": {
+    "title": "Contactos",
+    "subtitle": "Estamos à sua disposição",
+    "sectionTitle": "Fale Connosco",
+    "sectionSubtitle": "Reservas, eventos ou informações gerais",
+    "phone": "Telefone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "location": "Localização",
+    "whatsappMessage": "Olá, gostaria de informações sobre o Hotel Casa do Capitão.",
+    "formTitle": "Formulário de Contacto",
+    "formSubtitle": "Envie-nos a sua mensagem",
+    "name": "Nome",
+    "namePlaceholder": "O seu nome",
+    "subject": "Assunto",
+    "subjectPlaceholder": "Assunto da mensagem",
+    "message": "Mensagem",
+    "messagePlaceholder": "Escreva a sua mensagem...",
+    "successMessage": "Mensagem enviada com sucesso. Entraremos em contacto em breve.",
+    "errorMessage": "Não foi possível enviar a mensagem.",
+    "validation": {
+      "name": "Indique o seu nome.",
+      "email": "Indique um email válido.",
+      "subject": "Indique o assunto.",
+      "message": "Escreva a sua mensagem."
+    }
+  },
+  "restaurant": {
+    "title": "Restaurante",
+    "subtitle": "Clube Comodoro",
+    "sectionTitle": "Clube Comodoro",
+    "sectionSubtitle": "Gastronomia sobre a lagoa",
+    "p1": "O Restaurante Clube Comodoro é a joia gastronómica do Hotel Casa do Capitão. Estendendo-se sobre a lagoa de Inhambane, oferece uma experiência única onde os sabores são realçados pela brisa do oceano e vistas panorâmicas sobre a baía.",
+    "p2": "A nossa cozinha combina a tradição culinária moçambicana com influências portuguesas, privilegiando produtos locais — especialmente o marisco fresco pescado nas águas da região. O espaço acolhe desde pequenos jantares românticos a grandes eventos e banquetes de conferência.",
+    "menuTitle": "Destaques do Menu",
+    "menu": [
+      "Mariscos frescos da Baía de Inhambane",
+      "Grelhados à portuguesa",
+      "Pratos típicos moçambicanos",
+      "Buffets para eventos e conferências",
+      "Jantar al fresco junto à piscina",
+      "Carta de vinhos internacional"
+    ],
+    "hours": "Pequeno-almoço: 07:00 – 10:00\nAlmoço: 12:00 – 15:00\nJantar: 18:30 – 22:00"
+  },
+  "facilities": {
+    "title": "Facilidades",
+    "subtitle": "Tudo para uma estadia confortável",
+    "sectionTitle": "Serviços e Instalações",
+    "sectionSubtitle": "Comodidades disponíveis para todos os hóspedes",
+    "intro": "O Hotel Casa do Capitão oferece soluções modernas de hospitalidade num ambiente histórico. Desde o pequeno-almoço até ao transfer do aeroporto, pensámos em cada detalhe da sua estadia."
+  },
+  "location": {
+    "title": "Localização",
+    "sectionTitle": "Onde Estamos",
+    "sectionSubtitle": "Na marginal da Baía de Inhambane",
+    "p1": "O Hotel Casa do Capitão situa-se na marginal da Baía de Inhambane, a poucos minutos a pé do centro histórico da cidade. A baía, com as suas águas calmas e rica vida marinha, é um dos destinos de mergulho e observação de golfinhos mais procurados de Moçambique.",
+    "p2": "A apenas 3,8 km do Aeroporto de Inhambane (INH), com ligações aéreas diárias de Maputo e Joanesburgo, o hotel é facilmente acessível tanto de carro (cerca de 5 horas desde Maputo) como de avião.",
+    "nearbyTitle": "Pontos Próximos",
+    "places": {
+      "market": {
+        "name": "Mercado de Inhambane",
+        "distance": "15 min a pé"
+      },
+      "cathedral": {
+        "name": "Catedral de Nossa Senhora da Conceição",
+        "distance": "600 m"
+      },
+      "museum": {
+        "name": "Museu de Inhambane",
+        "distance": "600 m"
+      },
+      "mosque": {
+        "name": "Mesquita Nova",
+        "distance": "500 m"
+      },
+      "airport": {
+        "name": "Aeroporto de Inhambane (INH)",
+        "distance": "3,8 km"
+      },
+      "beach": {
+        "name": "Praia da Barra",
+        "distance": "30 min de carro"
+      }
+    }
+  },
+  "policies": {
+    "title": "Políticas",
+    "subtitle": "Informações importantes",
+    "sectionTitle": "Políticas do Hotel",
+    "sectionSubtitle": "Condições gerais de estadia",
+    "items": {
+      "checkin": {
+        "title": "Check-in / Check-out",
+        "content": "Check-in a partir das 14:00. Check-out até às 11:00. Early check-in e late check-out sujeitos a disponibilidade."
+      },
+      "cancellation": {
+        "title": "Cancelamento",
+        "content": "Cancelamentos até 48 horas antes da data de chegada são gratuitos. Cancelamentos tardios ou no-show podem ser cobrados conforme a tarifa reservada."
+      },
+      "children": {
+        "title": "Crianças",
+        "content": "Crianças até 5 anos alojam gratuitamente quando utilizam camas existentes. Berços disponíveis mediante pedido."
+      },
+      "pets": {
+        "title": "Animais",
+        "content": "Animais de estimação não são permitidos no hotel, com exceção de animais de assistência devidamente identificados."
+      },
+      "payment": {
+        "title": "Pagamento",
+        "content": "Aceitamos Visa, Mastercard e pagamentos em metical (MZN). Depósito pode ser solicitado para reservas de grupos ou eventos."
+      },
+      "privacy": {
+        "title": "Privacidade",
+        "content": "Os dados pessoais recolhidos são utilizados exclusivamente para processamento de reservas e comunicação com hóspedes, em conformidade com a legislação moçambicana."
+      }
+    }
+  },
+  "highlights": {
+    "quartos": {
+      "title": "Quartos",
+      "description": "24 unidades com vista para a baía."
+    },
+    "restaurante": {
+      "title": "Restaurante",
+      "description": "Clube Comodoro sobre a lagoa."
+    },
+    "piscina": {
+      "title": "Piscina",
+      "description": "Relaxe com vista para o oceano."
+    },
+    "baia": {
+      "title": "Vista para a Baía",
+      "description": "270° de panorama sobre Inhambane."
+    }
+  },
+  "facilitiesList": {
+    "wifi": {
+      "title": "Wi-Fi Grátis",
+      "description": "Internet sem fios disponível em todo o hotel."
+    },
+    "restaurante": {
+      "title": "Restaurante",
+      "description": "Clube Comodoro com gastronomia moçambicana e portuguesa."
+    },
+    "piscina": {
+      "title": "Piscina Exterior",
+      "description": "Piscina de água salgada com área para crianças."
+    },
+    "pequeno-almoco": {
+      "title": "Pequeno-almoço",
+      "description": "Buffet matinal com produtos locais e internacionais."
+    },
+    "room-service": {
+      "title": "Serviço de Quarto",
+      "description": "Refeições e bebidas servidas no conforto do seu quarto."
+    },
+    "recepcao": {
+      "title": "Receção 24h",
+      "description": "Atendimento disponível a qualquer hora do dia."
+    },
+    "lavandaria": {
+      "title": "Lavandaria",
+      "description": "Serviço de lavagem e engomadoria mediante pedido."
+    },
+    "transfer": {
+      "title": "Transfer Aeroporto",
+      "description": "Transporte desde o Aeroporto de Inhambane (INH)."
+    },
+    "estacionamento": {
+      "title": "Estacionamento",
+      "description": "Estacionamento seguro para hóspedes do hotel."
+    }
+  },
+  "roomTypes": {
+    "quarto-duplo": {
+      "name": "Quarto Duplo",
+      "shortDescription": "Quarto elegante com vista para a Baía de Inhambane, ar condicionado e casa de banho privativa.",
+      "description": "Os quartos duplos do Hotel Casa do Capitão combinam conforto moderno com o charme da antiga residência do capitão do porto. Cada unidade dispõe de cama de casal, ar condicionado, televisão por satélite, mini-bar (mediante pedido), Wi-Fi gratuito e casa de banho privativa com duche. Desfrute de uma vista privilegiada sobre a baía desde a sua janela ou varanda.",
+      "amenities": [
+        "Vista para a baía",
+        "Ar condicionado",
+        "TV por satélite",
+        "Wi-Fi gratuito",
+        "Casa de banho privativa",
+        "Mini-bar (mediante pedido)",
+        "Serviço de quarto"
+      ]
+    },
+    "quarto-twin": {
+      "name": "Quarto Twin",
+      "shortDescription": "Duas camas individuais, ideal para amigos ou colegas em viagem de negócios.",
+      "description": "O quarto twin oferece duas camas confortáveis num ambiente refinado com decoração em madeira e tecidos naturais. Equipado com ar condicionado, televisão por satélite, Wi-Fi e casa de banho privativa, é a escolha perfeita para quem prefere camas separadas sem abdicar do conforto de um hotel 4 estrelas com vista marítima.",
+      "amenities": [
+        "Duas camas individuais",
+        "Vista para a baía",
+        "Ar condicionado",
+        "TV por satélite",
+        "Wi-Fi gratuito",
+        "Casa de banho privativa",
+        "Secador de cabelo"
+      ]
+    },
+    "apartamento-familiar": {
+      "name": "Apartamento Familiar",
+      "shortDescription": "Apartamento de dois quartos com kitchenette, perfeito para famílias ou estadias prolongadas.",
+      "description": "Os cinco apartamentos familiares do Casa do Capitão oferecem regime de auto-serviço com kitchenette equipada, dois quartos e casa de banho privativa. Com vista para a baía e acesso a todas as facilidades do hotel, são ideais para famílias que desejam espaço extra e flexibilidade durante a estadia em Inhambane.",
+      "amenities": [
+        "Dois quartos",
+        "Kitchenette equipada",
+        "Sala de estar",
+        "Vista para a baía",
+        "Ar condicionado",
+        "Wi-Fi gratuito",
+        "Casa de banho privativa",
+        "Pátio exterior"
+      ]
+    },
+    "suite-presidencial": {
+      "name": "Suite Presidencial",
+      "shortDescription": "A experiência mais exclusiva do hotel, com luxo, espaço e vista panorâmica de 270° sobre a baía.",
+      "description": "A Suite Presidencial representa o ápice da hospitalidade do Casa do Capitão. Num ambiente opulento e elegante, oferece espaço generoso, acabamentos de luxo e uma vista incomparável sobre a Baía de Inhambane. Pode ser preparada como suite de lua de mel, com todos os detalhes pensados para uma estadia memorável — desde o mini-bar ao serviço de quarto personalizado.",
+      "amenities": [
+        "Vista panorâmica 270°",
+        "Sala de estar privada",
+        "Cama king-size",
+        "Mini-bar",
+        "Ar condicionado",
+        "TV por satélite",
+        "Wi-Fi gratuito",
+        "Casa de banho de luxo",
+        "Serviço de quarto premium",
+        "Cofre"
+      ]
+    }
+  }
+}

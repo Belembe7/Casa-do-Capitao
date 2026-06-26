@@ -1,0 +1,365 @@
+{
+  "common": {
+    "hotelName": "Casa do Capitão",
+    "hotelFullName": "Hotel Casa do Capitão",
+    "back": "กลับ",
+    "success": "Success",
+    "warning": "Attention",
+    "error": "Error",
+    "guests": "guests",
+    "upTo": "Up to",
+    "capacity": "Capacity: up to {{count}} guests",
+    "openGoogleMaps": "Open in Google Maps",
+    "bookNow": "จองเลย",
+    "viewRooms": "View rooms",
+    "viewDetails": "View details",
+    "requestBooking": "Request booking",
+    "sendMessage": "Send message",
+    "bookTable": "Reserve a table",
+    "selectLanguage": "เลือกภาษา",
+    "searchLanguage": "Search language...",
+    "description": "Description",
+    "amenities": "Amenities",
+    "roomNotFound": "Room not found.",
+    "all": "ทั้งหมด"
+  },
+  "tabs": {
+    "home": "หน้าแรก",
+    "rooms": "ห้องพัก",
+    "booking": "จอง",
+    "gallery": "แกลเลอรี",
+    "contact": "ติดต่อ"
+  },
+  "home": {
+    "starBadge": "★ 4 ดาว",
+    "tagline": "4-star hotel on the Inhambane Bay waterfront",
+    "highlightsTitle": "ไฮไลท์",
+    "highlightsSubtitle": "Discover what makes Casa do Capitão special",
+    "historyTitle": "Maritime History",
+    "historySubtitle": "From the harbour captain's house to a landmark hotel",
+    "historyText": "Hotel Casa do Capitão occupies the former residence of the harbour captain of Inhambane, in an exclusive location on the bay waterfront. Built in 2010 on this historic heritage, the hotel combines the colonial and rustic architecture of the village with international luxury hospitality. With a 270° panoramic view over Inhambane Bay, it evokes the province's maritime era while offering all modern comforts.",
+    "exploreTitle": "Explore the Hotel",
+    "exploreSubtitle": "Discover all the experiences we have prepared for you",
+    "exploreAbout": "About the Hotel",
+    "exploreRestaurant": "Restaurant",
+    "exploreFacilities": "Facilities",
+    "exploreLocation": "Location",
+    "explorePolicies": "Policies"
+  },
+  "about": {
+    "title": "About the Hotel",
+    "sectionTitle": "Hotel Casa do Capitão",
+    "sectionSubtitle": "Luxury, history and hospitality in Inhambane",
+    "p1": "Welcome to Hotel Casa do Capitão, a benchmark in hospitality in Inhambane province, southern Mozambique. Located about 465 km north of Maputo, the hotel enjoys an exclusive location in the former harbour captain's residence, amid the colonial and rustic architecture of the historic village.",
+    "p2": "The Inhambane area offers a fascinating blend of old Portuguese influences with local Muslim culture. The hotel reflects this maritime and colonial heritage, evoking the era of navigators and port trade, while offering comfort and service of international standard.",
+    "highlightTitle": "Clube Comodoro Restaurant",
+    "highlightText": "Our restaurant extends over the lagoon and offers a world-class dining experience. From fresh seafood and Portuguese-inspired grills to traditionally decorated buffets — Clube Comodoro is a destination in itself.",
+    "p3": "With 24 exquisitely decorated rooms with natural fabrics and wood, a 270° panoramic view over Inhambane Bay and facilities for conferences of up to 300 people, Casa do Capitão is the ideal starting point to explore the Mozambican coast, diving in Tofo and Barra, and the rich culture of the region."
+  },
+  "rooms": {
+    "title": "ห้องพัก",
+    "subtitle": "24 units with bay views",
+    "sectionTitle": "Accommodations",
+    "sectionSubtitle": "Choose the ideal room for your stay in Inhambane",
+    "intro": "The hotel has 19 double rooms, 5 family apartments and a presidential suite, all with private bathrooms and views of Inhambane Bay.",
+    "roomTitle": "Room"
+  },
+  "booking": {
+    "title": "จอง",
+    "subtitle": "Request your stay",
+    "sectionTitle": "Booking Request",
+    "sectionSubtitle": "Fill in the form and we will contact you to confirm",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "E.g.: John Smith",
+    "email": "Email",
+    "emailPlaceholder": "example@email.com",
+    "phone": "Phone / WhatsApp",
+    "phonePlaceholder": "+258 84 XXX XXXX",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "datePlaceholder": "DD/MM/YYYY",
+    "guests": "Number of guests",
+    "guestsPlaceholder": "2",
+    "roomType": "Room type",
+    "roomTypePlaceholder": "Select room type",
+    "message": "Message (optional)",
+    "messagePlaceholder": "Special requests, arrival time...",
+    "submit": "Submit booking request",
+    "successMessage": "Booking request sent successfully",
+    "errorMessage": "Could not send the request. Please try again.",
+    "validation": {
+      "fullName": "Please enter your full name.",
+      "email": "Please enter a valid email.",
+      "phone": "Please enter your phone or WhatsApp.",
+      "checkIn": "Please enter check-in date.",
+      "checkOut": "Please enter check-out date.",
+      "guests": "Please enter number of guests.",
+      "roomType": "Please select a room type."
+    }
+  },
+  "gallery": {
+    "title": "แกลเลอรี",
+    "subtitle": "Hotel and surroundings images",
+    "sectionTitle": "Image Gallery",
+    "sectionSubtitle": "Explore Casa do Capitão in photographs",
+    "categories": {
+      "hotel": "Hotel",
+      "quartos": "Rooms",
+      "restaurante": "Restaurant",
+      "piscina": "Pool",
+      "baia": "Bay"
+    },
+    "items": {
+      "g1": "Hotel Casa do Capitão facade",
+      "g2": "Entrance hall",
+      "g3": "Terrace with bay view",
+      "g4": "Double room with sea view",
+      "g5": "Presidential suite",
+      "g6": "Family apartment",
+      "g7": "Clube Comodoro Restaurant",
+      "g8": "Fresh seafood",
+      "g9": "Dinner by the lagoon",
+      "g10": "Outdoor pool",
+      "g11": "Pool bar",
+      "g12": "Inhambane Bay",
+      "g13": "Sunset on the waterfront",
+      "g14": "Aerial view of the bay"
+    }
+  },
+  "contact": {
+    "title": "ติดต่อ",
+    "subtitle": "We are at your service",
+    "sectionTitle": "Get in Touch",
+    "sectionSubtitle": "Reservations, events or general information",
+    "phone": "Phone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "location": "Location",
+    "whatsappMessage": "Hello, I would like information about Hotel Casa do Capitão.",
+    "formTitle": "Contact Form",
+    "formSubtitle": "Send us your message",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "subject": "Subject",
+    "subjectPlaceholder": "Message subject",
+    "message": "Message",
+    "messagePlaceholder": "Write your message...",
+    "successMessage": "Message sent successfully. We will contact you shortly.",
+    "errorMessage": "Could not send the message.",
+    "validation": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email.",
+      "subject": "Please enter a subject.",
+      "message": "Please write your message."
+    }
+  },
+  "restaurant": {
+    "title": "Restaurant",
+    "subtitle": "Clube Comodoro",
+    "sectionTitle": "Clube Comodoro",
+    "sectionSubtitle": "Dining over the lagoon",
+    "p1": "Clube Comodoro Restaurant is the gastronomic jewel of Hotel Casa do Capitão. Extending over the Inhambane lagoon, it offers a unique experience where flavours are enhanced by the ocean breeze and panoramic views over the bay.",
+    "p2": "Our kitchen combines Mozambican culinary tradition with Portuguese influences, favouring local products — especially fresh seafood caught in the region's waters. The space welcomes everything from intimate romantic dinners to large events and conference banquets.",
+    "menuTitle": "Menu Highlights",
+    "menu": [
+      "Fresh seafood from Inhambane Bay",
+      "Portuguese-style grills",
+      "Typical Mozambican dishes",
+      "Buffets for events and conferences",
+      "Al fresco dining by the pool",
+      "International wine list"
+    ],
+    "hours": "Breakfast: 07:00 – 10:00\nLunch: 12:00 – 15:00\nDinner: 18:30 – 22:00"
+  },
+  "facilities": {
+    "title": "Facilities",
+    "subtitle": "Everything for a comfortable stay",
+    "sectionTitle": "Services & Facilities",
+    "sectionSubtitle": "Amenities available to all guests",
+    "intro": "Hotel Casa do Capitão offers modern hospitality solutions in a historic setting. From breakfast to airport transfer, we have thought of every detail of your stay."
+  },
+  "location": {
+    "title": "Location",
+    "sectionTitle": "Where We Are",
+    "sectionSubtitle": "On the Inhambane Bay waterfront",
+    "p1": "Hotel Casa do Capitão is located on the Inhambane Bay waterfront, a few minutes' walk from the historic city centre. The bay, with its calm waters and rich marine life, is one of Mozambique's most sought-after diving and dolphin-watching destinations.",
+    "p2": "Just 3.8 km from Inhambane Airport (INH), with daily flights from Maputo and Johannesburg, the hotel is easily accessible by car (about 5 hours from Maputo) or by plane.",
+    "nearbyTitle": "Nearby Places",
+    "places": {
+      "market": {
+        "name": "Inhambane Market",
+        "distance": "15 min walk"
+      },
+      "cathedral": {
+        "name": "Cathedral of Our Lady of Conception",
+        "distance": "600 m"
+      },
+      "museum": {
+        "name": "Inhambane Museum",
+        "distance": "600 m"
+      },
+      "mosque": {
+        "name": "New Mosque",
+        "distance": "500 m"
+      },
+      "airport": {
+        "name": "Inhambane Airport (INH)",
+        "distance": "3.8 km"
+      },
+      "beach": {
+        "name": "Barra Beach",
+        "distance": "30 min drive"
+      }
+    }
+  },
+  "policies": {
+    "title": "Policies",
+    "subtitle": "Important information",
+    "sectionTitle": "Hotel Policies",
+    "sectionSubtitle": "General stay conditions",
+    "items": {
+      "checkin": {
+        "title": "Check-in / Check-out",
+        "content": "Check-in from 14:00. Check-out until 11:00. Early check-in and late check-out subject to availability."
+      },
+      "cancellation": {
+        "title": "Cancellation",
+        "content": "Cancellations up to 48 hours before arrival date are free. Late cancellations or no-show may be charged according to the reserved rate."
+      },
+      "children": {
+        "title": "Children",
+        "content": "Children up to 5 years stay free when using existing beds. Cots available on request."
+      },
+      "pets": {
+        "title": "Pets",
+        "content": "Pets are not allowed in the hotel, except for duly identified assistance animals."
+      },
+      "payment": {
+        "title": "Payment",
+        "content": "We accept Visa, Mastercard and payments in metical (MZN). Deposit may be required for group or event bookings."
+      },
+      "privacy": {
+        "title": "Privacy",
+        "content": "Personal data collected is used exclusively for processing reservations and communicating with guests, in compliance with Mozambican legislation."
+      }
+    }
+  },
+  "highlights": {
+    "quartos": {
+      "title": "Rooms",
+      "description": "24 units with bay views."
+    },
+    "restaurante": {
+      "title": "Restaurant",
+      "description": "Clube Comodoro over the lagoon."
+    },
+    "piscina": {
+      "title": "Pool",
+      "description": "Relax with ocean views."
+    },
+    "baia": {
+      "title": "Bay View",
+      "description": "270° panorama over Inhambane."
+    }
+  },
+  "facilitiesList": {
+    "wifi": {
+      "title": "Free Wi-Fi",
+      "description": "Wireless internet available throughout the hotel."
+    },
+    "restaurante": {
+      "title": "Restaurant",
+      "description": "Clube Comodoro with Mozambican and Portuguese cuisine."
+    },
+    "piscina": {
+      "title": "Outdoor Pool",
+      "description": "Saltwater pool with children's area."
+    },
+    "pequeno-almoco": {
+      "title": "Breakfast",
+      "description": "Morning buffet with local and international products."
+    },
+    "room-service": {
+      "title": "Room Service",
+      "description": "Meals and drinks served in the comfort of your room."
+    },
+    "recepcao": {
+      "title": "24h Reception",
+      "description": "Service available at any time of day."
+    },
+    "lavandaria": {
+      "title": "Laundry",
+      "description": "Washing and ironing service on request."
+    },
+    "transfer": {
+      "title": "Airport Transfer",
+      "description": "Transport from Inhambane Airport (INH)."
+    },
+    "estacionamento": {
+      "title": "Parking",
+      "description": "Secure parking for hotel guests."
+    }
+  },
+  "roomTypes": {
+    "quarto-duplo": {
+      "name": "Double Room",
+      "shortDescription": "Elegant room with view of Inhambane Bay, air conditioning and private bathroom.",
+      "description": "The double rooms at Hotel Casa do Capitão combine modern comfort with the charm of the former harbour captain's residence. Each unit has a double bed, air conditioning, satellite TV, mini-bar (on request), free Wi-Fi and a private bathroom with shower. Enjoy a privileged view of the bay from your window or balcony.",
+      "amenities": [
+        "Bay view",
+        "Air conditioning",
+        "Satellite TV",
+        "Free Wi-Fi",
+        "Private bathroom",
+        "Mini-bar (on request)",
+        "Room service"
+      ]
+    },
+    "quarto-twin": {
+      "name": "Twin Room",
+      "shortDescription": "Two single beds, ideal for friends or business colleagues.",
+      "description": "The twin room offers two comfortable beds in a refined setting with wood décor and natural fabrics. Equipped with air conditioning, satellite TV, Wi-Fi and private bathroom, it is the perfect choice for those who prefer separate beds without giving up the comfort of a 4-star hotel with maritime views.",
+      "amenities": [
+        "Two single beds",
+        "Bay view",
+        "Air conditioning",
+        "Satellite TV",
+        "Free Wi-Fi",
+        "Private bathroom",
+        "Hair dryer"
+      ]
+    },
+    "apartamento-familiar": {
+      "name": "Family Apartment",
+      "shortDescription": "Two-bedroom apartment with kitchenette, perfect for families or extended stays.",
+      "description": "The five family apartments at Casa do Capitão offer self-catering with equipped kitchenette, two bedrooms and private bathroom. With bay views and access to all hotel facilities, they are ideal for families wanting extra space and flexibility during their stay in Inhambane.",
+      "amenities": [
+        "Two bedrooms",
+        "Equipped kitchenette",
+        "Living room",
+        "Bay view",
+        "Air conditioning",
+        "Free Wi-Fi",
+        "Private bathroom",
+        "Outdoor patio"
+      ]
+    },
+    "suite-presidencial": {
+      "name": "Presidential Suite",
+      "shortDescription": "The most exclusive hotel experience, with luxury, space and 270° panoramic bay view.",
+      "description": "The Presidential Suite represents the pinnacle of Casa do Capitão hospitality. In an opulent and elegant setting, it offers generous space, luxury finishes and an incomparable view over Inhambane Bay. It can be prepared as a honeymoon suite, with every detail designed for a memorable stay — from the mini-bar to personalised room service.",
+      "amenities": [
+        "270° panoramic view",
+        "Private living room",
+        "King-size bed",
+        "Mini-bar",
+        "Air conditioning",
+        "Satellite TV",
+        "Free Wi-Fi",
+        "Luxury bathroom",
+        "Premium room service",
+        "Safe"
+      ]
+    }
+  }
+}

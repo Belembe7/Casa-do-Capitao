@@ -1,0 +1,10 @@
+# Assets — Hotel Casa do Capitão
+
+Coloque aqui imagens locais do hotel quando disponíveis:
+
+- `logo.png` — Logotipo do hotel
+- `banner.jpg` — Imagem principal do banner
+- `rooms/` — Fotografias dos quartos
+- `gallery/` — Galeria por categorias
+
+Nesta versão inicial, as imagens são carregadas via URLs externas (Unsplash) nos ficheiros em `src/data/`.
